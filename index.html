@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chess Game</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>♚ Chess</h1>
+        <div class="game-info">
+            <div id="turn-indicator" class="turn-indicator">White's turn</div>
+            <div id="game-status" class="game-status"></div>
+        </div>
+        <div class="board-container">
+            <div id="chess-board" class="chess-board"></div>
+        </div>
+        <div class="captured-pieces">
+            <div class="captured-section">
+                <h3>Captured by Black</h3>
+                <div id="captured-by-black" class="captured-list"></div>
+            </div>
+            <div class="captured-section">
+                <h3>Captured by White</h3>
+                <div id="captured-by-white" class="captured-list"></div>
+            </div>
+        </div>
+        <button id="reset-btn" class="reset-btn">New Game</button>
+        <div id="promotion-modal" class="modal hidden">
+            <div class="modal-content">
+                <h3>Promote Pawn</h3>
+                <div class="promotion-pieces">
+                    <div class="promotion-piece" data-piece="q">♛</div>
+                    <div class="promotion-piece" data-piece="r">♜</div>
+                    <div class="promotion-piece" data-piece="b">♝</div>
+                    <div class="promotion-piece" data-piece="n">♞</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
